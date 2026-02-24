@@ -95,7 +95,7 @@ def fetch_player_info(uid, region):
             "message": f"Invalid region. Supported: {', '.join(sorted(ALLOWED_REGIONS))}"
         }
 
-    api_url = f"https://kallu-info-api.vercel.app/accinfo?uid={uid}&region={region}"
+    api_url = f"https://star-info-api.vercel.app/accinfo?uid=14558992145&region=IND"
     max_retries = 2
     timeout = 30
 
